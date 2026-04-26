@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "93778783567",
+    "project_id": "adaptistudy-28e81",
+    "storage_bucket": "adaptistudy-28e81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93778783567:android:e79373cb49346a912a293a",
+        "android_client_info": {
+          "package_name": "com.adaptistudyapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "93778783567-ikh1or9tv4uvo4ho6es3tlj2umhpvi0b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.adaptistudyapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "93778783567-gqp14pqgnqghvv1fdvmk8dja32gme27r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo-ORbXU-jRtgTD1jexxwEmeIslD3xb0Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "93778783567-8kfkurgug4s5nnjjs42ksnspncibajea.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
